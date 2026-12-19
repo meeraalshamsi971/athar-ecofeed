@@ -149,3 +149,10 @@ Tatweer Hackathon 2026 — Edition 2
 Environment Track
 
 Al Dhafra, United Arab Emirates
+## 13. Supporting Evidence
+
+Screenshots of the working MVP and preliminary user feedback are available in the repository.
+
+[View supporting evidence](https://github.com/meeraalshamsi971/athar-ecofeed/tree/main)
+
+The screenshots document prototype functionality and preliminary feedback, not verified field outcomes or formal partnerships.
