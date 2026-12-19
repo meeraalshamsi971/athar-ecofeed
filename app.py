@@ -282,13 +282,22 @@ elif page == "Resource Map":
         lambda x: locations[x][1]
     )
 
-    st.map(
+    
+    fig = px.scatter_map(
         map_data,
-        latitude="lat",
-        longitude="lon",
+        lat="lat",
+        lon="lon",
         size="Available (kg)",
-        zoom=7
+        color="Safety",
+        hover_name="Supplier",
+        hover_data=["Location", "Material"],
+        zoom=7,
+        height=500,
+        map_style="open-street-map"
     )
+
+    st.plotly_chart(fig, use_container_width=True)
+
 
     st.dataframe(
         suppliers,
