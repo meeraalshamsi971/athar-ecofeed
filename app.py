@@ -291,10 +291,12 @@ elif page == "Resource Map":
         color="Safety",
         hover_name="Supplier",
         hover_data=["Location", "Material"],
-        zoom=7,
-        height=500,
-        map_style="open-street-map"
-    )
+                zoom=8,
+        center={"lat": 23.50, "lon": 53.35},
+        color_discrete_map={
+            "Pending assessment": "#D4A017",
+            "Flagged": "#DC3545"
+        },
 
     st.plotly_chart(fig, use_container_width=True)
 
